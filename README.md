@@ -64,6 +64,11 @@ trust_remote_code: true
 ```bash
 llamafactory-cli webchat examples/inference/qwen3_lora_sft.yaml
 ```
-
+- 推理结果实例
+  
+  <img src="result.png" alt="outline" width="1000"/>
 ## 训练曲线可视化
-- 训练过程中，LLaMA-Factory会将训练日志以jsonl格式保存在指定路径（如saves/qwen3-4b/lora/sft/trainer_log.jsonl）。我们可以通过读取这些日志文件来提取训练损失和当前步骤数，并使用Matplotlib库绘制训练曲线。可通过示例代码（draw.py），用于从日志文件中提取数据并绘制训练损失曲线
+- 训练过程中，LLaMA-Factory会将训练日志以jsonl格式保存在指定路径（如saves/qwen3-4b/lora/sft/trainer_log.jsonl）。我们可以通过读取这些日志文件来提取训练损失和当前步骤数，并使用Matplotlib库绘制训练曲线。可通过示例代码（draw.py），用于从日志文件中提取数据并绘制训练损失曲线。 
+- 训练曲线如图
+  
+  <img src="loss.png" alt="outline" width="600"/>
