@@ -2,7 +2,7 @@
 本项目旨在对 Qwen3-4B-Instruct-2507 模型进行法律领域的微调，以提升其在法律文本处理和理解方面的能力。
 
 ## 相关技术
-- Qwen3-4B-Instruct-2507 模型： Qwen3-4B-Instruct-2507 是Qwen3系列中的一个SFT版本，具有40亿参数，采用了先进的Transformer架构，上下文长度原生支持262,144，适用于多种自然语言处理任务。
+- Qwen3-4B-Instruct-2507 模型： Qwen3-4B-Instruct-2507 是Qwen3系列中的一个SFT版本，具有4B参数，采用了先进的Transformer架构，上下文长度原生支持262,144，适用于多种自然语言处理任务。
 - LoRA技术： LoRA（Low-Rank Adaptation）是一种高效的模型微调技术，通过引入低秩矩阵来减少微调过程中需要更新的参数数量，从而降低计算资源需求。LoRA在保持模型原有能力的前提下，实现了任务特定的高效适应。 
 - LLaMA-Factory： LLaMA-Factory是一个用于大模型微调的工具，支持多种微调方法，如LoRA微调、全量微调（full）以及冻结微调（freeze）等。它提供了灵活的配置选项，方便用户根据需求进行模型调优。 
 
